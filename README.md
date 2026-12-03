@@ -15,3 +15,7 @@
 - [구현 브랜치 `board_stt_tts`](https://github.com/donghwnaa/cafe-kiosk-ai/tree/board_stt_tts)에서 Android 앱과 보드 연동 코드를 확인할 수 있습니다.
 - [대화 검증 시나리오](https://github.com/donghwnaa/cafe-kiosk-ai/blob/board_stt_tts/docs/mallo-conversation-checks.md)에는 메뉴 추가, 옵션 확인, 수량 변경, 주문 취소를 시험할 때 쓸 발화와 예상 화면이 정리되어 있습니다.
 - [오프라인 음성 인식 안내](https://github.com/donghwnaa/cafe-kiosk-ai/blob/board_stt_tts/docs/mallo-offline-stt.md)에서 보드의 음성 인식 설정을 확인할 수 있습니다.
+
+## 개발문서
+
+[기말 개발문서 6종 통합본 (PDF)](docs/mallo-development-docs.pdf)
